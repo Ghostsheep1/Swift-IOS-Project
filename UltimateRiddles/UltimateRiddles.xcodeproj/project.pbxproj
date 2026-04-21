@@ -1,0 +1,557 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BE2341A3251BD12E00B7E2C6 /* UltimateRiddlesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE2341A2251BD12E00B7E2C6 /* UltimateRiddlesApp.swift */; };
+		BE2341A5251BD12E00B7E2C6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE2341A4251BD12E00B7E2C6 /* ContentView.swift */; };
+		BE2341A7251BD12F00B7E2C6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BE2341A6251BD12F00B7E2C6 /* Assets.xcassets */; };
+		BE2341AA251BD12F00B7E2C6 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BE2341A9251BD12F00B7E2C6 /* Preview Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BE2341B1251BD13000B7E2C6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BE234197251BD12D00B7E2C6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BE23419E251BD12D00B7E2C6;
+			remoteInfo = UltimateRiddles;
+		};
+		BE2341BC251BD13000B7E2C6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BE234197251BD12D00B7E2C6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BE23419E251BD12D00B7E2C6;
+			remoteInfo = UltimateRiddles;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		BE23419F251BD12D00B7E2C6 /* UltimateRiddles.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = UltimateRiddles.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BE2341A2251BD12E00B7E2C6 /* UltimateRiddlesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UltimateRiddlesApp.swift; sourceTree = "<group>"; };
+		BE2341A4251BD12E00B7E2C6 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		BE2341A6251BD12F00B7E2C6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BE2341A9251BD12F00B7E2C6 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		BE2341AB251BD13000B7E2C6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BE2341B0251BD13000B7E2C6 /* UltimateRiddlesTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = UltimateRiddlesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BE2341BB251BD13000B7E2C6 /* UltimateRiddlesUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = UltimateRiddlesUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BE23419C251BD12D00B7E2C6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BE2341AD251BD13000B7E2C6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BE2341B8251BD13000B7E2C6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BE234196251BD12D00B7E2C6 = {
+			isa = PBXGroup;
+			children = (
+				BE2341A1251BD12D00B7E2C6 /* UltimateRiddles */,
+				BE2341A0251BD12D00B7E2C6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BE2341A0251BD12D00B7E2C6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BE23419F251BD12D00B7E2C6 /* UltimateRiddles.app */,
+				BE2341B0251BD13000B7E2C6 /* UltimateRiddlesTests.xctest */,
+				BE2341BB251BD13000B7E2C6 /* UltimateRiddlesUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BE2341A1251BD12D00B7E2C6 /* UltimateRiddles */ = {
+			isa = PBXGroup;
+			children = (
+				BE2341A2251BD12E00B7E2C6 /* UltimateRiddlesApp.swift */,
+				BE2341A4251BD12E00B7E2C6 /* ContentView.swift */,
+				BE2341A6251BD12F00B7E2C6 /* Assets.xcassets */,
+				BE2341AB251BD13000B7E2C6 /* Info.plist */,
+				BE2341A8251BD12F00B7E2C6 /* Preview Content */,
+			);
+			path = UltimateRiddles;
+			sourceTree = "<group>";
+		};
+		BE2341A8251BD12F00B7E2C6 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				BE2341A9251BD12F00B7E2C6 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BE23419E251BD12D00B7E2C6 /* UltimateRiddles */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BE2341C4251BD13000B7E2C6 /* Build configuration list for PBXNativeTarget "UltimateRiddles" */;
+			buildPhases = (
+				BE23419B251BD12D00B7E2C6 /* Sources */,
+				BE23419C251BD12D00B7E2C6 /* Frameworks */,
+				BE23419D251BD12D00B7E2C6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = UltimateRiddles;
+			productName = UltimateRiddles;
+			productReference = BE23419F251BD12D00B7E2C6 /* UltimateRiddles.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BE2341AF251BD13000B7E2C6 /* UltimateRiddlesTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BE2341C7251BD13000B7E2C6 /* Build configuration list for PBXNativeTarget "UltimateRiddlesTests" */;
+			buildPhases = (
+				BE2341AC251BD13000B7E2C6 /* Sources */,
+				BE2341AD251BD13000B7E2C6 /* Frameworks */,
+				BE2341AE251BD13000B7E2C6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BE2341B2251BD13000B7E2C6 /* PBXTargetDependency */,
+			);
+			name = UltimateRiddlesTests;
+			productName = UltimateRiddlesTests;
+			productReference = BE2341B0251BD13000B7E2C6 /* UltimateRiddlesTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		BE2341BA251BD13000B7E2C6 /* UltimateRiddlesUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BE2341CA251BD13000B7E2C6 /* Build configuration list for PBXNativeTarget "UltimateRiddlesUITests" */;
+			buildPhases = (
+				BE2341B7251BD13000B7E2C6 /* Sources */,
+				BE2341B8251BD13000B7E2C6 /* Frameworks */,
+				BE2341B9251BD13000B7E2C6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BE2341BD251BD13000B7E2C6 /* PBXTargetDependency */,
+			);
+			name = UltimateRiddlesUITests;
+			productName = UltimateRiddlesUITests;
+			productReference = BE2341BB251BD13000B7E2C6 /* UltimateRiddlesUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BE234197251BD12D00B7E2C6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1200;
+				LastUpgradeCheck = 1200;
+				TargetAttributes = {
+					BE23419E251BD12D00B7E2C6 = {
+						CreatedOnToolsVersion = 12.0;
+					};
+					BE2341AF251BD13000B7E2C6 = {
+						CreatedOnToolsVersion = 12.0;
+						TestTargetID = BE23419E251BD12D00B7E2C6;
+					};
+					BE2341BA251BD13000B7E2C6 = {
+						CreatedOnToolsVersion = 12.0;
+						TestTargetID = BE23419E251BD12D00B7E2C6;
+					};
+				};
+			};
+			buildConfigurationList = BE23419A251BD12D00B7E2C6 /* Build configuration list for PBXProject "UltimateRiddles" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BE234196251BD12D00B7E2C6;
+			productRefGroup = BE2341A0251BD12D00B7E2C6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BE23419E251BD12D00B7E2C6 /* UltimateRiddles */,
+				BE2341AF251BD13000B7E2C6 /* UltimateRiddlesTests */,
+				BE2341BA251BD13000B7E2C6 /* UltimateRiddlesUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BE23419D251BD12D00B7E2C6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BE2341AA251BD12F00B7E2C6 /* Preview Assets.xcassets in Resources */,
+				BE2341A7251BD12F00B7E2C6 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BE2341AE251BD13000B7E2C6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BE2341B9251BD13000B7E2C6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BE23419B251BD12D00B7E2C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BE2341A5251BD12E00B7E2C6 /* ContentView.swift in Sources */,
+				BE2341A3251BD12E00B7E2C6 /* UltimateRiddlesApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BE2341AC251BD13000B7E2C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BE2341B7251BD13000B7E2C6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BE2341B2251BD13000B7E2C6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BE23419E251BD12D00B7E2C6 /* UltimateRiddles */;
+			targetProxy = BE2341B1251BD13000B7E2C6 /* PBXContainerItemProxy */;
+		};
+		BE2341BD251BD13000B7E2C6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BE23419E251BD12D00B7E2C6 /* UltimateRiddles */;
+			targetProxy = BE2341BC251BD13000B7E2C6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BE2341C2251BD13000B7E2C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BE2341C3251BD13000B7E2C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BE2341C5251BD13000B7E2C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_ASSET_PATHS = "\"UltimateRiddles/Preview Content\"";
+				DEVELOPMENT_TEAM = 9AHU86CT6R;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = UltimateRiddles/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lighspeed.UltimateRiddles;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BE2341C6251BD13000B7E2C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_ASSET_PATHS = "\"UltimateRiddles/Preview Content\"";
+				DEVELOPMENT_TEAM = 9AHU86CT6R;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = UltimateRiddles/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lighspeed.UltimateRiddles;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BE2341C8251BD13000B7E2C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 9AHU86CT6R;
+				INFOPLIST_FILE = UltimateRiddlesTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lighspeed.UltimateRiddlesTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/UltimateRiddles.app/UltimateRiddles";
+			};
+			name = Debug;
+		};
+		BE2341C9251BD13000B7E2C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 9AHU86CT6R;
+				INFOPLIST_FILE = UltimateRiddlesTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lighspeed.UltimateRiddlesTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/UltimateRiddles.app/UltimateRiddles";
+			};
+			name = Release;
+		};
+		BE2341CB251BD13000B7E2C6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 9AHU86CT6R;
+				INFOPLIST_FILE = UltimateRiddlesUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lighspeed.UltimateRiddlesUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = UltimateRiddles;
+			};
+			name = Debug;
+		};
+		BE2341CC251BD13000B7E2C6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 9AHU86CT6R;
+				INFOPLIST_FILE = UltimateRiddlesUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lighspeed.UltimateRiddlesUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = UltimateRiddles;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BE23419A251BD12D00B7E2C6 /* Build configuration list for PBXProject "UltimateRiddles" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BE2341C2251BD13000B7E2C6 /* Debug */,
+				BE2341C3251BD13000B7E2C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BE2341C4251BD13000B7E2C6 /* Build configuration list for PBXNativeTarget "UltimateRiddles" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BE2341C5251BD13000B7E2C6 /* Debug */,
+				BE2341C6251BD13000B7E2C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BE2341C7251BD13000B7E2C6 /* Build configuration list for PBXNativeTarget "UltimateRiddlesTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BE2341C8251BD13000B7E2C6 /* Debug */,
+				BE2341C9251BD13000B7E2C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BE2341CA251BD13000B7E2C6 /* Build configuration list for PBXNativeTarget "UltimateRiddlesUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BE2341CB251BD13000B7E2C6 /* Debug */,
+				BE2341CC251BD13000B7E2C6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BE234197251BD12D00B7E2C6 /* Project object */;
+}
